@@ -1,0 +1,22 @@
+Package: muc-archive-keyring
+Architecture: all
+Version: 2026.12.15
+Multi-Arch: foreign
+Priority: optional
+Section: misc
+Maintainer: MUC <faqenright@gmail.com>
+Installed-Size: 23
+Filename: pool/main/muc-archive-keyring/muc-archive-keyring_2026.12.15_all.deb
+Size: 3100
+MD5sum: a4fc4e19ccb9ddf82126f574dccea34c
+SHA1: f7299fd40b4625c9ab20f134f0128b10f9878560
+SHA256: 2a248dbdf3685b2610783bce557eecfc7e6bcbd04344858ef631b9cdb37bb027
+SHA512: 8e5c837197784730e130bddfa5924e38ec8e0f59ebe78f11a291cb4ce324b632dca715efbb3bb663514583dc918f22b7ee3e6809145d537af663376db5a86681
+Description: OpenPGP keys and apt source of the MUC package repository
+ Installs the public keys that sign the MUC apt repository
+ (https://apt.mucbits.ca/), /usr/share/keyrings/muc-archive-keyring.pgp,
+ and the apt source that uses them, /etc/apt/sources.list.d/muc.sources.
+ Both the working key and the backup key are included, so a streamer keeps
+ updating if the working key has to be replaced. A new key or a new expiry
+ comes as a new version of this package.
+
