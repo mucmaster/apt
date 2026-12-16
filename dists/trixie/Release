@@ -1,28 +1,28 @@
 Architectures: arm64 armhf
 Codename: trixie
 Components: main
-Date: Wed, 16 Dec 2026 23:18:51 +0000
+Date: Wed, 16 Dec 2026 23:21:30 +0000
 Description: MUC packages built by muc-builder
 Label: MUC
 Origin: MUC
 Suite: trixie
 MD5Sum:
- 8d0410c497f6cc6ad46dcc5cca36c6ff             2262 main/binary-arm64/Packages
- c83284c7d59ad8d2550691e344496e00             1230 main/binary-arm64/Packages.gz
- 8d0410c497f6cc6ad46dcc5cca36c6ff             2262 main/binary-armhf/Packages
- c83284c7d59ad8d2550691e344496e00             1230 main/binary-armhf/Packages.gz
+ 98ac3dd7e2c91e601688ad45633c52b7             3482 main/binary-arm64/Packages
+ 35371cbd2afa31acfb68a230c8a9ccfe             1799 main/binary-arm64/Packages.gz
+ 98ac3dd7e2c91e601688ad45633c52b7             3482 main/binary-armhf/Packages
+ 35371cbd2afa31acfb68a230c8a9ccfe             1799 main/binary-armhf/Packages.gz
 SHA1:
- 47fc75c64015ee76222fc9021d76aa6e92f9ba01             2262 main/binary-arm64/Packages
- 12397e7d5e68eae7c8f9b4e5e58a9afbaeab93ec             1230 main/binary-arm64/Packages.gz
- 47fc75c64015ee76222fc9021d76aa6e92f9ba01             2262 main/binary-armhf/Packages
- 12397e7d5e68eae7c8f9b4e5e58a9afbaeab93ec             1230 main/binary-armhf/Packages.gz
+ 4ca608238f3614a8d174024fcdf202ae6903a4c4             3482 main/binary-arm64/Packages
+ e627ac601119223442b4da2f3c5e16fba06c4b4e             1799 main/binary-arm64/Packages.gz
+ 4ca608238f3614a8d174024fcdf202ae6903a4c4             3482 main/binary-armhf/Packages
+ e627ac601119223442b4da2f3c5e16fba06c4b4e             1799 main/binary-armhf/Packages.gz
 SHA256:
- 17de0144823cde8e0ed0c7a66e7a4dd0976bf5c90ee37a245334c1780f0cbe54             2262 main/binary-arm64/Packages
- 399e79c2e5e50a94728d289f507b35dd06b71cbb5dd06ab014e2e16379d9874d             1230 main/binary-arm64/Packages.gz
- 17de0144823cde8e0ed0c7a66e7a4dd0976bf5c90ee37a245334c1780f0cbe54             2262 main/binary-armhf/Packages
- 399e79c2e5e50a94728d289f507b35dd06b71cbb5dd06ab014e2e16379d9874d             1230 main/binary-armhf/Packages.gz
+ f96df0a3ab07b068a1f4173de1143cab1679f6edc1e449ed1acd726055356dc1             3482 main/binary-arm64/Packages
+ 9d5bdf38524ecadc9c54d5b95b7d5faaf4674e13b67211504bb78398b9a36926             1799 main/binary-arm64/Packages.gz
+ f96df0a3ab07b068a1f4173de1143cab1679f6edc1e449ed1acd726055356dc1             3482 main/binary-armhf/Packages
+ 9d5bdf38524ecadc9c54d5b95b7d5faaf4674e13b67211504bb78398b9a36926             1799 main/binary-armhf/Packages.gz
 SHA512:
- 79067e70d4ee99af910f0f6b39a46b284b79b0fce8a11fb1a9236b7422c058fff7cf4c36e97cfbf31be7dc3b124bcf9ca006f1584dbdb206aa2b65820c9583d6             2262 main/binary-arm64/Packages
- 25e9a6f9b4b42fa9fc7f4a618d7868f2ca226d21cc0811a62c652e08ef5c23546f8d1cdd2f933ca725d88149c3f6d15b2682f46443e28c524b1d12eeba66b6dd             1230 main/binary-arm64/Packages.gz
- 79067e70d4ee99af910f0f6b39a46b284b79b0fce8a11fb1a9236b7422c058fff7cf4c36e97cfbf31be7dc3b124bcf9ca006f1584dbdb206aa2b65820c9583d6             2262 main/binary-armhf/Packages
- 25e9a6f9b4b42fa9fc7f4a618d7868f2ca226d21cc0811a62c652e08ef5c23546f8d1cdd2f933ca725d88149c3f6d15b2682f46443e28c524b1d12eeba66b6dd             1230 main/binary-armhf/Packages.gz
+ e401e29b9f5ea84542e597d5254cb0e243f25d26a19a7e3760ab16b2325128a36e35781c7caa9286211a096fb4f17899623ff2ea85483ebd7772a9e1f5e70033             3482 main/binary-arm64/Packages
+ 642864b53c82c4a165144c57ee0aeb5b6061cd8108accd526a9cf37cd4f603667a63dfe768f793761db7cccd9374a27e815ded321250c8b0382595221d566d56             1799 main/binary-arm64/Packages.gz
+ e401e29b9f5ea84542e597d5254cb0e243f25d26a19a7e3760ab16b2325128a36e35781c7caa9286211a096fb4f17899623ff2ea85483ebd7772a9e1f5e70033             3482 main/binary-armhf/Packages
+ 642864b53c82c4a165144c57ee0aeb5b6061cd8108accd526a9cf37cd4f603667a63dfe768f793761db7cccd9374a27e815ded321250c8b0382595221d566d56             1799 main/binary-armhf/Packages.gz
