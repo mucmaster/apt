@@ -43,25 +43,3 @@ Description: Raspberry Pi music streamer (MUCstreamer)
  upmpdcli comes from its own apt repository, which must be added before
  installing (see BUILDING.md, "Apt repositories").
 
-Package: qobuz-proxy
-Architecture: all
-Version: 1.7.8-6
-Priority: optional
-Section: sound
-Maintainer: MUCstreamer <faqenright@gmail.com>
-Installed-Size: 719
-Depends: python3-aiohttp, python3-async-upnp-client, python3-jwt, python3-protobuf, python3-websockets, python3-yaml, python3-zeroconf, python3:any, systemd | systemd-standalone-sysusers | systemd-sysusers, python3
-Filename: pool/main/qobuz-proxy/qobuz-proxy_1.7.8-6_all.deb
-Size: 130596
-MD5sum: 2b35877d9784d90b1c45c24fc05037ad
-SHA1: d0dc5e29f38a84eca8e2c31f9a2128af902e6056
-SHA256: 95738c18ea7adba55f84003476a8a8ad2823a00b57ba2f93b6f474ab8b578229
-SHA512: c5e36ef498bd90f33b3d33e9c2dda42390e3313241f1123e8e149d90ff8d47b2714d0977ec8bb8dafaa9aafe8c455d6e179044254c4a291a77a02d622c291ea9
-Homepage: https://github.com/leolobato/qobuz-proxy
-Description: Qobuz Connect receiver that plays to a DLNA renderer
- Makes a box appear as a speaker in the Qobuz app and plays what is cast to it
- on a UPnP/DLNA renderer (on MUCstreamer: upmpdcli's AV renderer). Packaged for
- MUCstreamer by muc-builder; it runs as the system user qobuz-proxy with its
- settings and sign-in in /var/lib/qobuz-proxy. The service is installed but not
- enabled: MUCstreamer's settings page turns it on.
-
