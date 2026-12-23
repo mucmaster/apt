@@ -1,11 +1,47 @@
-<!DOCTYPE html><html><head><meta charset="utf-8"><title>MUC apt repository</title></head><body>
-<h1>MUC apt repository</h1><p>Debian packages for MUC streamers (trixie, main: arm64 armhf), built by muc-builder and
-signed with the keys in <a href="muc-archive-keyring.pgp">muc-archive-keyring.pgp</a>.
-Install the package <code>muc-archive-keyring</code> to use it.</p>
-<h2>Phone apps</h2><ul>
-<li><b>mucstreamer</b> app 1.35.0 for Android: <a href="https://github.com/mucmaster/mucstreamer/releases/download/v1.35.0/mucstreamer-1.35.0.apk">mucstreamer-1.35.0.apk</a>
-(SHA-256 <code>cde44de0ddf72a3285620c6804b17d18236a5bc2439e3d10355ae7012d039ae8</code>; signing certificate SHA-256 <code>f4ca461830e7bccc2b6038f0c726e1bf0bb64ed3b28e8938c14c6af4b50395f1</code>).
-The newest is always at <a href="app/mucstreamer/">https://apt.mucbits.ca/app/mucstreamer/</a>.</li>
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>MUC apt repository</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root { color-scheme: dark; }
+body { margin: 0 auto; max-width: 60rem; padding: 2.5rem 1.25rem; background: #0E0E0F; color: #ECE8E1; font: 1rem/1.6 system-ui, sans-serif; }
+h1 { margin: 0; font-size: 1.7rem; line-height: 1.25; }
+h2 { margin: 2.25rem 0 .6rem; font-size: 1.1rem; }
+p, ul { margin: 0; }
+ul { padding: 0; list-style: none; }
+a { color: #C9A45C; }
+.sub, .app { color: #A39E95; }
+.app { margin-top: 2.25rem; font-size: .875rem; }
+pre { margin: 0; padding: 1rem; overflow-x: auto; background: #17171A; border: 1px solid #2C2C30; border-radius: 8px; }
+pre, code { font: .875rem/1.6 ui-monospace, monospace; }
+code { overflow-wrap: anywhere; }
+pre code { overflow-wrap: normal; }
+pre + p { margin-top: .6rem; }
+</style></head><body>
+<h1>MUC apt repository</h1>
+<p class="sub">Debian 13 "trixie", arm64 and armhf</p>
+<h2>Add it once</h2>
+<pre><code>sudo curl -fsSL https://apt.mucbits.ca/muc-archive-keyring.pgp -o /usr/share/keyrings/muc-archive-keyring.pgp
+gpg --show-keys /usr/share/keyrings/muc-archive-keyring.pgp
+sudo tee /etc/apt/sources.list.d/muc.sources &gt;/dev/null &lt;&lt;'SRC'
+Types: deb
+URIs: https://apt.mucbits.ca/
+Suites: trixie
+Components: main
+Signed-By: /usr/share/keyrings/muc-archive-keyring.pgp
+SRC
+sudo apt-get update</code></pre>
+<h2>Signing keys</h2>
+<ul>
+<li><code>575DB4923D28159B53D651537EB931019B5B0423</code> (signing key)</li>
+<li><code>D608679180205D1D2D7FE2838FD97E2273EA14B8</code> (backup key)</li>
 </ul>
-<p>An update installs over the app you have, because every version is signed with the same key.</p>
+<h2>Packages</h2>
+<ul>
+<li><a href="pool/main/muc-archive-keyring/muc-archive-keyring_2026.12.15_all.deb">muc-archive-keyring 2026.12.15</a></li>
+<li><a href="pool/main/mucstreamer/mucstreamer_1.35.0_all.deb">mucstreamer 1.35.0</a></li>
+</ul>
+<h2>New Pi</h2>
+<pre><code>curl -fsSL https://mucbits.ca/install.sh | sudo sh</code></pre>
+<p><a href="https://mucbits.ca/download.html">https://mucbits.ca/download.html</a></p>
+<p class="app"><a href="https://apt.mucbits.ca/app/mucstreamer/">MUCstreamer app (APK)</a></p>
 </body></html>
