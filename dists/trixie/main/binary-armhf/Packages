@@ -1,17 +1,17 @@
 Package: muc-archive-keyring
 Architecture: all
-Version: 2026.12.15
+Version: 2026.12.26
 Multi-Arch: foreign
 Priority: optional
 Section: misc
-Maintainer: MUC <faqenright@gmail.com>
+Maintainer: MUC <mucdev@proton.me>
 Installed-Size: 23
-Filename: pool/main/muc-archive-keyring/muc-archive-keyring_2026.12.15_all.deb
-Size: 3100
-MD5sum: a4fc4e19ccb9ddf82126f574dccea34c
-SHA1: f7299fd40b4625c9ab20f134f0128b10f9878560
-SHA256: 2a248dbdf3685b2610783bce557eecfc7e6bcbd04344858ef631b9cdb37bb027
-SHA512: 8e5c837197784730e130bddfa5924e38ec8e0f59ebe78f11a291cb4ce324b632dca715efbb3bb663514583dc918f22b7ee3e6809145d537af663376db5a86681
+Filename: pool/main/muc-archive-keyring/muc-archive-keyring_2026.12.26_all.deb
+Size: 3180
+MD5sum: e98cbb8349a7cecd8786dfe4da6ea0b1
+SHA1: 77ca3930d2be9c628da32bd4379933964181e120
+SHA256: de04872819188146e37b99a5a6407168a1304b98aadf195e095017451094db4e
+SHA512: ab18055aa2a9bac5789e42b6d45339a528b07509a4601be0356e1a7e8520bfc3b3bdab8474d07fc2cce017a2b2755e5666941391c35d1dea63d32b867e1f82ae
 Description: OpenPGP keys and apt source of the MUC package repository
  Installs the public keys that sign the MUC apt repository
  (https://apt.mucbits.ca/), /usr/share/keyrings/muc-archive-keyring.pgp,
@@ -19,52 +19,6 @@ Description: OpenPGP keys and apt source of the MUC package repository
  Both the working key and the backup key are included, so a streamer keeps
  updating if the working key has to be replaced. A new key or a new expiry
  comes as a new version of this package.
-
-Package: mucstreamer
-Architecture: all
-Version: 1.34.0
-Priority: optional
-Section: sound
-Maintainer: MUCstreamer <faqenright@gmail.com>
-Installed-Size: 1069
-Depends: python3, python3-dbus-next, python3-cryptography, python3-pygame, libegl1, libgles2, libgl1-mesa-dri, iproute2, bluez, network-manager, avahi-daemon, iputils-ping, iw, alsa-utils, mpd, upmpdcli, upmpdcli-qobuz, muc-archive-keyring
-Filename: pool/main/mucstreamer/mucstreamer_1.34.0_all.deb
-Size: 534820
-MD5sum: 484d070a47e35c67d20b280ab49daf80
-SHA1: 51921c45e62644c647a4685399d542289ac1c95b
-SHA256: 40672fb7d1664730fa4314cf8238f43d9d2c799a6a9a12c7dec7ce83693019cd
-SHA512: 0923c18728d5f30ccf81f67825158539fcfdd3869689557dd330167e18dab5ab61bf8685d9362aca3020a59db802af104e96253bc7f0aabf08fc7d46a24343e3
-Description: Raspberry Pi music streamer (MUCstreamer)
- Wi-Fi setup over Bluetooth LE, the control service the Android app talks to,
- the HTTPS settings page, the Wi-Fi watchdog, the HDMI now-playing screen, and
- the configuration that plays mpd and upmpdcli on a HiFiBerry sound card with
- the format preserved.
- .
- upmpdcli comes from its own apt repository, which must be added before
- installing (see BUILDING.md, "Apt repositories").
-
-Package: mucstreamer
-Architecture: all
-Version: 1.35.0
-Priority: optional
-Section: sound
-Maintainer: MUCstreamer <faqenright@gmail.com>
-Installed-Size: 1139
-Depends: python3, python3-dbus-next, python3-cryptography, python3-pygame, libegl1, libgles2, libgl1-mesa-dri, iproute2, bluez, network-manager, avahi-daemon, iputils-ping, iw, alsa-utils, mpd, upmpdcli, upmpdcli-qobuz, muc-archive-keyring
-Filename: pool/main/mucstreamer/mucstreamer_1.35.0_all.deb
-Size: 537412
-MD5sum: bb6983372b4879f8962e3055d40af3c7
-SHA1: c7068e72c15bb631a716a73f68d546b20f5bbb38
-SHA256: ece8b54d26e29154118a8020d9ce899815f14a358c590749f2b7eacccf0f0e63
-SHA512: 15379c14ea78a9f07d1ded76af681c770b7315f63ea0a11777acca1255785eb0c86b8677eea497078dac640aeae79fbb3a0739ef324baee38e7021f981cec365
-Description: Raspberry Pi music streamer (MUCstreamer)
- Wi-Fi setup over Bluetooth LE, the control service the Android app talks to,
- the HTTPS settings page, the Wi-Fi watchdog, the HDMI now-playing screen, and
- the configuration that plays mpd and upmpdcli on a HiFiBerry sound card with
- the format preserved.
- .
- upmpdcli comes from its own apt repository, which must be added before
- installing (see BUILDING.md, "Apt repositories").
 
 Package: mucstreamer
 Architecture: all
